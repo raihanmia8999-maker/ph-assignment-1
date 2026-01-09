@@ -3,6 +3,7 @@
     padding: 0;
 }
 
+
 body.open-sans {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
@@ -113,6 +114,7 @@ body.open-sans {
     font-size: 16px;
     margin-right: 16px;
     cursor: pointer;
+    
 }
 
 .header-btn .btn-2{
@@ -184,4 +186,131 @@ body.open-sans {
     line-height: 20px;
     color: #627382;
     padding: 0 24px;
+}
+#brain-section{
+    margin-top: -20px;
+    background-color: #ffffff;
+}
+
+.second-brain{
+    display: flex;
+    padding: 120px;
+    align-items: center;
+    gap: 60px;
+  
+}
+
+.second-brain .brain-image{
+    width: 600px;
+    height: 600px;
+}
+
+.brain-contain h4{
+    font-size: 16px;
+    color: #469165;
+    text-transform: uppercase;
+    font-family: inter;
+}
+
+.brain-contain h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+    font-family: inter;
+    margin-top: 16px;
+}
+
+.brain-contain p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+    font-family: inter;
+    margin: 16px 0 40px 0;
+}
+
+.check-box{
+    display: inline;
+  
+}
+.check-box .fa-solid{
+    color: #30B868;
+}
+.check-box img{
+    height: 20px;
+    width: 20px;
+    padding-top: 5px;
+}
+
+.check-box h3{
+    margin-bottom: 16px;
+    font-family: inter;
+}
+
+.think-info{
+    height: 384px;
+    margin: 2px 120px 120px 120px;
+    border-radius: 12px;
+    text-align: center;
+    background-color: #F7F6F2;
+}
+
+.think-info h1{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: inter;
+    color: #001931;
+    padding-top: 80px;
+    padding-bottom: 16px;
+}
+
+.think-info p{
+    font-size: 16px;
+    line-height: 24px;
+    color: #627382;
+    text-align: center;
+    padding-bottom: 24px;
+
+}
+.think-info .btn{
+    padding: 16px;
+    border: none;
+    background-color: #469165;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 16px;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    cursor: pointer;
+}
+
+#footer{
+    background-color: #001931;
+}
+
+#footer .footer-contain{
+    margin: 120px 120px auto 120px;
+    padding-top: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#footer .footer-contain .social-icon h3{
+    font-size: 20px;
+    line-height: 28px;
+    color: #ffffff;
+}
+
+#footer .footer-contain .social-icon i{
+    color: #F7F6F2;
+}
+
+.copy{
+    color: #F7F6F2;
+    text-align: center;
+    margin: 80px 120px 0 120px;
+    padding-bottom: 30px;
+}
+.copy hr{
+    margin-bottom: 30px;
 }
