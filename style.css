@@ -4,7 +4,7 @@
 }
 
 
-body.open-sans {
+font.open-sans {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
 }
@@ -30,6 +30,7 @@ body.open-sans {
     list-style: none;
     display: inline;
     padding-right: 32px;
+    font-family: inter;
 }
 
 #nav-bar li a{
@@ -47,6 +48,12 @@ body.open-sans {
     background-color: #469165;
     border: none;
     border-radius: 5px;
+}
+
+#nav-bar button:hover{
+    background: none;
+    color: #469165;
+    border: 1px solid #469165;
 }
 
 #nav-bar button a{
@@ -283,6 +290,17 @@ body.open-sans {
     cursor: pointer;
 }
 
+.btn:hover{
+    background: none;
+    border: 1px solid #469165;
+    
+}
+.btn-2:hover{
+    background-color: #469165;
+    color: #F7F6F2;
+    border: none;
+}
+
 #footer{
     background-color: #001931;
 }
@@ -304,6 +322,7 @@ body.open-sans {
 #footer .footer-contain .social-icon i{
     color: #F7F6F2;
 }
+
 
 .copy{
     color: #F7F6F2;
